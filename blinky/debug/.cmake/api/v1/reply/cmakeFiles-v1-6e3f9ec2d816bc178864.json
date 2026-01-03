@@ -281,10 +281,6 @@
 		},
 		{
 			"isExternal" : true,
-			"path" : "/Users/tedd/zephyr-sdk-0.17.4/cmake/Zephyr-sdkConfigVersion.cmake"
-		},
-		{
-			"isExternal" : true,
 			"path" : "/Users/tedd/zephyr-sdk-0.17.4/cmake/Zephyr-sdkConfig.cmake"
 		},
 		{

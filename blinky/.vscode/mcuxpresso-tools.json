@@ -7,7 +7,7 @@
   "projectType": "zephyr-freestanding",
   "projectName": "color_blinky",
   "sdk": {
-    "version": "4.3.0",
-    "path": "/Users/tedd/dev/Zephyr/zephyr"
+    "path": "/Users/tedd/dev/Zephyr/zephyr",
+    "version": "4.3.0"
   }
 }

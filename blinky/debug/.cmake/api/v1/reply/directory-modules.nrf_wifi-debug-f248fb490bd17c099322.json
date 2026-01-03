@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "modules/nrf_wifi",
+		"source" : "/Users/tedd/dev/Zephyr/zephyr/zephyr/modules/nrf_wifi"
+	}
+}

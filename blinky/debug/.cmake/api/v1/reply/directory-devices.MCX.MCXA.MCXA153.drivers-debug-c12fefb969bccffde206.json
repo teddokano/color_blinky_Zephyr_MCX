@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "devices/MCX/MCXA/MCXA153/drivers",
+		"source" : "/Users/tedd/dev/Zephyr/zephyr/modules/hal/nxp/mcux/mcux-sdk-ng/devices/MCX/MCXA/MCXA153/drivers"
+	}
+}

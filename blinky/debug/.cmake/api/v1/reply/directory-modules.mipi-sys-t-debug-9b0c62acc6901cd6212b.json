@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "modules/mipi-sys-t",
+		"source" : "/Users/tedd/dev/Zephyr/zephyr/modules/debug/mipi-sys-t"
+	}
+}

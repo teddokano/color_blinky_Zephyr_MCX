@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "modules/lora-basics-modem",
+		"source" : "/Users/tedd/dev/Zephyr/zephyr/zephyr/modules/lora-basics-modem"
+	}
+}

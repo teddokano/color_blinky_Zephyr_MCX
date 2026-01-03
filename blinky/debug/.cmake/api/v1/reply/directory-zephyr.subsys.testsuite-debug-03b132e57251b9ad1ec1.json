@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "zephyr/subsys/testsuite",
+		"source" : "/Users/tedd/dev/Zephyr/zephyr/zephyr/subsys/testsuite"
+	}
+}

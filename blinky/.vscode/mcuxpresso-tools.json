@@ -1,0 +1,13 @@
+{
+  "version": "25.3",
+  "toolchainPath": "",
+  "linkedProjects": [],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "zephyr-freestanding",
+  "projectName": "color_blinky",
+  "sdk": {
+    "version": "4.3.0",
+    "path": "/Users/tedd/dev/Zephyr/zephyr"
+  }
+}
